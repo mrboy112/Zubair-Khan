@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MZK Enterprises - AC Service \u0026 Repair Katihar",
+  "description": "Professional AC repair and service in Katihar, Bihar. Same day doorstep service for Window and Split ACs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
